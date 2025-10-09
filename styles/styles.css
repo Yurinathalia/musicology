@@ -266,3 +266,390 @@ footer h3 {
     color: white;
     font-family: Montserrat, sans-serif;
 }
+
+@media (min-width: 352px) and (max-width: 480px) {
+    nav {
+        width: 915px;
+    }
+
+    .imagenes {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 70%;
+    }
+
+    .imagen3 {
+        width: 915px;
+    }
+
+    .palabras {
+        margin-right: 5px;
+    }
+
+    .palabras h1 {
+        margin-top: 100px;
+        font-size: 100px;
+    }
+
+    .palabras p {
+        font-size: 23px;
+        width: 400px;
+    }
+
+    button {
+        margin-top: 10px;
+        width: 180px;
+    }
+
+    button h4 {
+        font-size: 20px;
+    }
+
+    .medio {
+        margin-top: 9px;
+        width: 915px;
+    }
+
+    .tres {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .america {
+        width: 230px;
+    }
+
+    .america h1 {
+        margin-top: 10px;
+        font-size: 30px;
+    }
+
+    .america p {
+        font-size: 19px;
+    }
+
+    .america img {
+        width: 230px;
+    }
+
+    .asia {
+        width: 230px;
+    }
+
+    .asia h1 {
+        margin-top: 10px;
+        font-size: 30px;
+    }
+
+    .asia p {
+        font-size: 19px;
+    }
+
+    .asia img {
+        width: 230px;
+    }
+
+    .aus {
+        width: 230px;
+    }
+
+    .aus h1 {
+        margin-top: 10px;
+        font-size: 30px;
+    }
+
+    .aus p {
+        font-size: 19px;
+    }
+
+    .aus img {
+        width: 230px;
+    }
+
+    .cont {
+        width: 915px;
+    }
+
+    .basic {
+        width: 250px;
+    }
+
+    .basic img {
+        width: 80px;
+        margin-left: 85px;
+    }
+
+    .basic h1 {
+        font-size: 30px;
+    }
+
+    .basic p {
+        font-size: 19px;
+    }
+
+    .basic button {
+        margin-left: 35px;
+    }
+
+    footer {
+        width: 915px;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    nav {
+        width: 915px;
+    }
+
+    .imagenes {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 70%;
+    }
+
+    .imagen3 {
+        width: 915px;
+    }
+
+    .palabras {
+        margin-right: 5px;
+    }
+
+    .palabras h1 {
+        margin-top: 100px;
+        font-size: 100px;
+    }
+
+    .palabras p {
+        font-size: 23px;
+        width: 400px;
+    }
+
+    button {
+        margin-top: 10px;
+        width: 180px;
+    }
+
+    button h4 {
+        font-size: 20px;
+    }
+
+    .medio {
+        margin-top: 9px;
+        width: 915px;
+    }
+
+    .tres {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .america {
+        width: 230px;
+    }
+
+    .america h1 {
+        margin-top: 10px;
+        font-size: 30px;
+    }
+
+    .america p {
+        font-size: 19px;
+    }
+
+    .america img {
+        width: 230px;
+    }
+
+    .asia {
+        width: 230px;
+    }
+
+    .asia h1 {
+        margin-top: 10px;
+        font-size: 30px;
+    }
+
+    .asia p {
+        font-size: 19px;
+    }
+
+    .asia img {
+        width: 230px;
+    }
+
+    .aus {
+        width: 230px;
+    }
+
+    .aus h1 {
+        margin-top: 10px;
+        font-size: 30px;
+    }
+
+    .aus p {
+        font-size: 19px;
+    }
+
+    .aus img {
+        width: 230px;
+    }
+
+    .cont {
+        width: 915px;
+    }
+
+    .basic {
+        width: 250px;
+    }
+
+    .basic img {
+        width: 80px;
+        margin-left: 85px;
+    }
+
+    .basic h1 {
+        font-size: 30px;
+    }
+
+    .basic p {
+        font-size: 19px;
+    }
+
+    .basic button {
+        margin-left: 35px;
+    }
+
+    footer {
+        width: 915px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1279px) {
+    nav {
+        width: 942px;
+    }
+
+    .imagenes {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 70%;
+    }
+
+    .imagen3 {
+        width: 942px;
+    }
+
+    .palabras {
+        margin-right: 5px;
+    }
+
+    .palabras h1 {
+        margin-top: 100px;
+        font-size: 100px;
+    }
+
+    .palabras p {
+        font-size: 23px;
+        width: 400px;
+    }
+
+    button {
+        margin-top: 10px;
+        width: 180px;
+    }
+
+    button h4 {
+        font-size: 20px;
+    }
+
+    .medio {
+        margin-top: 9px;
+        width: 942px;
+    }
+
+    .tres {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .america {
+        width: 230px;
+    }
+
+    .america h1 {
+        margin-top: 10px;
+        font-size: 30px;
+    }
+
+    .america p {
+        font-size: 19px;
+    }
+
+    .america img {
+        width: 230px;
+    }
+
+    .asia {
+        width: 230px;
+    }
+
+    .asia h1 {
+        margin-top: 10px;
+        font-size: 30px;
+    }
+
+    .asia p {
+        font-size: 19px;
+    }
+
+    .asia img {
+        width: 230px;
+    }
+
+    .aus {
+        width: 230px;
+    }
+
+    .aus h1 {
+        margin-top: 10px;
+        font-size: 30px;
+    }
+
+    .aus p {
+        font-size: 19px;
+    }
+
+    .aus img {
+        width: 230px;
+    }
+
+    .cont {
+        width: 942px;
+    }
+
+    .basic {
+        width: 250px;
+    }
+
+    .basic img {
+        width: 80px;
+        margin-left: 85px;
+    }
+
+    .basic h1 {
+        font-size: 30px;
+    }
+
+    .basic p {
+        font-size: 19px;
+    }
+
+    .basic button {
+        margin-left: 35px;
+    }
+
+    footer {
+        width: 942px;
+    }
+}
